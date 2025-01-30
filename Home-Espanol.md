@@ -9,12 +9,12 @@ Este proyecto es una plataforma web que permite a los usuarios buscar IPS o hosp
 
 # Páginas
 
-- [Entregable 0](https://github.com/KevinQzG/HospitApp/wiki//Deliverable-0-Espanol)
-- [Entregable 1](https://github.com/KevinQzG/HospitApp/wiki//Deliverable-1-Espanol)
-- [Entregable 2](https://github.com/KevinQzG/HospitApp/wiki//Deliverable-2-Espanol)
-- [Entregable Final](https://github.com/KevinQzG/HospitApp/wiki//Final-Deliverable-Espanol)
-- [Retrospectiva](https://github.com/KevinQzG/HospitApp/wiki//Retrospective-Espanol)
-- [Reuniones](https://github.com/KevinQzG/HospitApp/wiki/Meetings-Espanol)
+- [Entregable 0](Deliverable-0-Espanol)
+- [Entregable 1](Deliverable-1-Espanol)
+- [Entregable 2](Deliverable-2-Espanol)
+- [Entregable Final](Final-Deliverable-Espanol)
+- [Retrospectiva](Retrospective-Espanol)
+- [Reuniones](Meetings-Espanol)
 
 # Colaboradores
 

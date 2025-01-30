@@ -1,4 +1,4 @@
->**Languages:** [English](Home) | [Español](Home-Espanol)
+>**Languages:** [English](Meetings) | [Español](Meetings-Espanol)
 
 <h1 align="center">Meetings 📣</h1>
 This page works as the repository for all the gathered information from each meeting. It's a progress history of our activities throughout each meeting until the project's completion. We have scheduled at least a weekly meeting for Wednesdays at 9 am and these weeklies are expected to last at least 15 minutes.

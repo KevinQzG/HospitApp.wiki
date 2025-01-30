@@ -1,4 +1,4 @@
->**Languages:** [English](Home) | [Español](Home-Espanol)
+>**Languages:** [English](Deliverable-0) | [Español](Deliverable-0-Espanol)
 
 # Deliverable 0
 
@@ -8,7 +8,7 @@
 
 ![User Story Mapping](./img/Deliverable%200/User%20Story%20Mapping.png)
 
-*[View the interactive User Story Mapping on Miro](https://miro.com/your-miro-link-here)*
+*[View the interactive User Story Mapping on Miro](https://miro.com/app/board/uXjVLmZ0PQA=/?share_link_id=173303742601)*
 
 ### 3.2 Backlog
 

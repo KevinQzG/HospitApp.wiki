@@ -1,1 +1,1 @@
->**Languages:** [English](Home) | [Español](Home-Espanol)
+>**Idiomas:** [English](Final-Deliverable) | [Español](Final-Deliverable-Espanol)

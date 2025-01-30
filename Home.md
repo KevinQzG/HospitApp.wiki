@@ -9,12 +9,12 @@ This project is a web-based platform that enables users to search for IPSs or ho
 
 # Pages
 
-- [Deliverable 0](https://github.com/KevinQzG/HospitApp/wiki//Deliverable-0)
-- [Deliverable 1](https://github.com/KevinQzG/HospitApp/wiki//Deliverable-1)
-- [Deliverable 2](https://github.com/KevinQzG/HospitApp/wiki//Deliverable-2)
-- [Final Deliverable](https://github.com/KevinQzG/HospitApp/wiki//Final-Deliverable)
-- [Retrospective](https://github.com/KevinQzG/HospitApp/wiki//Retrospective)
-- [Meetings](https://github.com/KevinQzG/HospitApp/wiki/Meetings)
+- [Deliverable 0](Deliverable-0)
+- [Deliverable 1](Deliverable-1)
+- [Deliverable 2](Deliverable-2)
+- [Final Deliverable](Final-Deliverable)
+- [Retrospective](Retrospective)
+- [Meetings](Meetings)
 
 # Collaborators
 
