@@ -14,5 +14,6 @@ We had this meeting to define the problem and its software solution. We also sha
 Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía. 
 
 ## Evidence
-
+![User Story Mapping Elaboration](./img/Meetings/User%20Story%20Mapping.png)
+![Client Chat](./img/Meetings/User%20Story%20Mapping.png)
 <br>
