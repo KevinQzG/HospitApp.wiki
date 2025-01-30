@@ -1,10 +1,11 @@
+>**Languages:** [English](Home) | [Español](Home-Espanol)
+
 >Welcome to the Hospitapp wiki!
 
 <h1 align="center">HospitApp</h1> 
 <p align="center"><img align="center" width="350" alt="Application Logo" src="./img/logo_d.png"></img></p>
 
-
-This project is a web product that allows people to store and try their clothes on virtually. It's also a project for the Integrator Project 1 course at EAFIT University and It's divided into 4 deliverables.
+This project is a web-based platform that enables users to search for IPSs or hospitals in Colombia based on their specialty and EPS. It is also part of the Integrator Project 2 course at EAFIT University and is divided into four deliverables.
 
 # Pages
 
