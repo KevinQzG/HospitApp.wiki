@@ -9,7 +9,7 @@ This page works as the repository for all the gathered information from each mee
 
 # Sprint 0
 ## First Meeting
-#### Date and Time
+### Date and Time
 - January 30, 2025 from 12 PM to 2PM.
 
 ### Techniques or Tools
