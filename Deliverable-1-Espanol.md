@@ -1,1 +1,0 @@
->**Idiomas:** [English](Deliverable-1) | [Español](Deliverable-1-Espanol)

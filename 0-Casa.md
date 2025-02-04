@@ -1,11 +1,11 @@
->**Idiomas:** [English](Home) | [Español](Home-Espanol)
+>**Idiomas:** [English](Home) | [Español](0-Casa)
 
 > ¡Bienvenido a la wiki de Hospitapp!
 
 <h1 align="center">HospitApp</h1> 
 <p align="center"><img align="center" width="350" alt="Logotipo de la aplicación" src="./img/logo_d.png"></img></p>
 
-Este proyecto es una plataforma web que permite a los usuarios buscar IPS o hospitales en Colombia según su especialidad y su EPS. También es parte del curso Proyecto Integrador 2 en la Universidad EAFIT y está dividido en cuatro entregables.
+HospitApp ofrece **una solución inteligente, fácil de usar y en tiempo real** que permite a los usuarios **localizar rápidamente** los hospitales más adecuados y navegar hasta ellos sin esfuerzo.
 
 # Páginas
 
@@ -20,4 +20,4 @@ Este proyecto es una plataforma web que permite a los usuarios buscar IPS o hosp
 
 - [Juan Felipe Restrepo](https://github.com/JuanFelipeRestrepoBuitrago)
 - [Kevin Quiroz](https://github.com/KevinQzG)
-- [Julián Mejía](https://github.com/TomasPinedaNaranjo)
+- [Julián Mejía](https://github.com/julimejia)

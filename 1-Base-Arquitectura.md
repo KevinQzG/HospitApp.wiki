@@ -1,4 +1,4 @@
->**Idiomas:** [English](Deliverable-0) | [Español](Deliverable-0-Espanol)
+>**Idiomas:** [English](0-Architectural-Basis) | [Español](0-Base-Arquitectura)
 
 # Entregable 0
 

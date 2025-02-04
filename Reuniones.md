@@ -1,4 +1,4 @@
->**Idiomas:** [English](Meetings) | [Español](Meetings-Espanol)
+>**Idiomas:** [English](Meetings) | [Español](Reuniones)
 
 <h1 align="center">Reuniones 📣</h1>
 

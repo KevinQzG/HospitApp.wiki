@@ -1,4 +1,4 @@
->**Languages:** [English](Home) | [Español](Home-Espanol)
+>**Languages:** [English](Home) | [Español](0-Casa)
 
 >Welcome to the Hospitapp wiki!
 
