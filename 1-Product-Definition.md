@@ -93,6 +93,9 @@ HospitApp offers **a smart, user-friendly, and real-time solution** that allows 
 
 ### 1.4 Description of the Interaction Process 
 
+![Use Cases Diagram Image](./img/Deliverable%200/Product%20Definition/Use%20Cases%20Diagram%20HospitApp%20P2.jpg)
+*[Interact with HospitApp's Use Cases Diagram](https://miro.com/app/board/uXjVLjWqotc=/?share_link_id=894732702580)*
+
 ### 1.5 Terms Glossary
 
 ## 2. Needs Determination
