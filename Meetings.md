@@ -56,3 +56,25 @@ Juan Felipe Restrepo, Kevin Quiróz, Julián Mejía and the client, Luis Carlos 
 ![Meeting Picture](./img/Meetings/2/meeting-2.jpeg)
 
 <br>
+
+## Third Meeting
+### Date and Time
+- February 5, 2025 from 9 AM to 9:15 AM.
+
+### Techniques or Tools
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+We didn't have any conflicts during this meeting. We just discussed about the data that we need to normalize for the database.
+
+### Subject
+We had this meeting to assign tasks to each member of the team about the sprint 0. Julian, will work in the architectural basis document, Kevin in the Mockups and Prototype testing, and me in the product definition document. We also discussed about the data that we need to normalize for the database. 
+
+### Participants
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+![Meeting in EAFIT Picture](./img/Meetings/3/Meeting%203.jpeg)
+
+<br>
