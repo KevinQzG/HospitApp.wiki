@@ -167,13 +167,20 @@ HospitApp offers **a smart, user-friendly, and real-time solution** that allows 
 
 ### 2.1. Communication Techniques
 
+We mainly used 2 techniques to communicate with among the team members, the stakeholders and gather the requirements for the platform:
+
+1. **Interviews**: We conducted interviews mainly virtual with the stakeholder to gather information about the health system, getting our requirements approved and feedback on the platform's design and functionalities. 
+2. **Meetings**: We held meetings with the team members to discuss the platform's architecture, design, functionalities, work distribution and progress on the first delivery. These meetings helped us to align our vision and ensure that we were all on the same page. They were face-to-face meetings and virtual meetings. 
+
+The meetings information was stored in the [Meeting Page](./Meetings.md) of the Wiki. 
+
 ### 2.2. Exploration of Records and Similar Applications
 
-| Similar Application | URL | Contact |
-|------------------|------------------|---------|
-| **ArcGIS**     | [Product Owner]        | [Email](mailto:luiscarlos3007@hotmail.com) |
-| **Hola Doctor**     | [Programmer/UX-UI Designer]        | [GitHub](https://github.com/KevinQzG)  |
-| **Doctoralia**     | [Scrum Master/Tester]        | [GitHub](https://github.com/JuanFelipeRestrepoBuitrago) |
+| Similar Application | URL | Screen | Difference Factor | 
+|------------------|------------------|---------|---------|
+| **ArcGIS** | [ArcGIS](https://www.arcgis.com/apps/mapviewer/index.html?webmap=392a8a8ae29c4d8083f1e963b3141493) | ![Web Page ArcGIS Image](./img/Deliverable%200/Product%20Definition/Argis.png) | This web page allows user to watch all the existing laboratories, drugstores and hospitals from Colombia. Nevertheless, it doesn't show what services the hospitals offer, which EPSs cover a hospital and it's not very user-friendly. Besides, it doesn't even give you indications to get to the selected hospital. |
+| **HolaDoctor** | [HolaDoctor](https://holadoctor.com/) | ![Web Page HolaDoctor Image](./img/Deliverable%200/Product%20Definition/HolaDoctor.png) | This web application offers medical or health advice to users. In addition, it tells people what to do with various medical problems or conditions. However, it does not help you find a hospital where you can be treated according to your EPS, nor does it help you get to the desired hospital. It is simply an informative application about health.|
+| **Doctoralia** | [HolaDoctor](https://www.doctoralia.co/) | ![Web Page Doctoralia Image](./img/Deliverable%200/Product%20Definition/Doctoralia.png) | This web application filters physicians by their need (Specialty, Diseases, Services, etc.) and the city where you need the treatment. Although this application has information about the hospital, its information is not 100% accurate. Many of their specialties and EPSs do not match with the actual information of a hospital. |
 
 ## 3. Product's User Story Mapping and Backlog
 
