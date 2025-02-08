@@ -2,8 +2,9 @@
 
 > ¡Bienvenido a la wiki de Hospitapp!
 
-<h1 align="center">HospitApp</h1> 
-<p align="center"><img align="center" width="350" alt="Logotipo de la aplicación" src="./img/logo_d.png"></img></p>
+<p align="center">
+  <img width="250" alt="HospitApp Logo" src="https://github.com/user-attachments/assets/10a594b5-f8d9-4202-bc05-bc31027e7206">
+</p>
 
 HospitApp ofrece **una solución inteligente, fácil de usar y en tiempo real** que permite a los usuarios **localizar rápidamente** los hospitales más adecuados y navegar hasta ellos sin esfuerzo.
 
