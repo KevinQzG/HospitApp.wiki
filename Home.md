@@ -2,8 +2,11 @@
 
 >Welcome to the Hospitapp wiki!
 
-<h1 align="center">HospitApp</h1> 
-<p align="center"><img align="center" width="350" alt="Application Logo" src="./img/logo_d.png"></img></p>
+<p align="center">
+  <img width="250" alt="HospitApp Logo" src="https://github.com/user-attachments/assets/10a594b5-f8d9-4202-bc05-bc31027e7206">
+</p>
+
+
 
 # 📌 HospitApp
 
@@ -19,7 +22,7 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 - [Tech Stack](#tech-stack)  
 - [Deliverable 0](Deliverable-0)
 - [Deliverable 1](Deliverable-1)
-- [Deliverable 2](Deliverable-2)
+- [Deliverable 2](Deliver
 - [Final Deliverable](Final-Deliverable)
 - [Retrospective](Retrospective)
 - [Meetings](Meetings)
