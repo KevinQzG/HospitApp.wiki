@@ -10,7 +10,7 @@
 
 # 📌 HospitApp
 
-HospitApp is a **web-based platform** designed to **optimize access to healthcare services** in Colombia. It provides **fast and accurate** information about hospitals and clinics, integrating advanced features to enhance the user experience and ensure an **efficient arrival** at the right medical facility.
+HospitApp is a **web-based platform** designed to **optimize access to healthcare services** in Antioquia, Colombia. It provides **fast and accurate** information about hospitals and clinics, integrating advanced features to enhance the user experience and ensure an **efficient arrival** at the right medical facility.
 
 ---
 
@@ -20,10 +20,8 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
   - [Features & Functionalities](#features--functionalities)  
 - [Impact of HospitApp](#impact-of-hospitapp)  
 - [Tech Stack](#tech-stack)  
-- [Deliverable 0](Deliverable-0)
-- [Deliverable 1](Deliverable-1)
-- [Deliverable 2](Deliver
-- [Final Deliverable](Final-Deliverable)
+- [Product Definition](1-Product-Definition)
+- [Architectural Basis](1-Architectural-Basis)
 - [Retrospective](Retrospective)
 - [Meetings](Meetings)
 
@@ -31,7 +29,7 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 
 ## Problem Statement  
 
-In Colombia, accessing healthcare services **efficiently and quickly** is a challenge for many people, especially:
+In Antioquia, accessing healthcare services **efficiently and quickly** is a challenge for many people, especially:
 - Those facing **emergencies**.
 - Individuals unfamiliar with the **healthcare system**.
 - Patients with **specific insurance coverage** restrictions.
@@ -76,7 +74,7 @@ HospitApp ensures **faster and more informed medical access** by helping users:
 - **Navigate efficiently** to medical facilities.  
 - **Reduce waiting times** and access **better healthcare services**.  
 
-🚀 **HospitApp: The fastest, safest, and smartest way to find medical care in Colombia.**  
+🚀 **HospitApp: The fastest, safest, and smartest way to find medical care in Antioquia, Colombia.**  
 
 ---
 
