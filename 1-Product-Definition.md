@@ -1,5 +1,3 @@
->**Languages:** [English](1-Product-Definition) | [Español](1-Definicion-Producto)
-
 # Product Definition
 
 ## Table of Contents
@@ -138,6 +136,12 @@ HospitApp offers **a smart, user-friendly, and real-time solution** that allows 
 | **Architect** | A person who designs the platform's architecture, ensuring that it is scalable, secure, and efficient. |
 | **Programmer** | A person who writes the code for the platform, ensuring that it works as expected and that it meets the requirements. |
 | **Product Owner** | A person who is responsible for the product and ensures that it meets the needs of the users and the stakeholders. |
+| **Backlog** | A list of all the tasks that need to be done to complete the platform. |
+| **Sprint** | A time-boxed period during which a specific set of tasks must be completed. |
+| **User Story** | A description of a feature or functionality of the platform from the perspective of the user. |
+| **Prototype** | A model or mockup of the platform that allows the stakeholders to see how it will look and work. |
+| **Mockup** | A visual representation of the platform that shows the layout, design, and functionality. |
+| **User Story Mapping** | A technique that helps to organize and prioritize the user stories of the platform. |
 | **API** | Application Programming Interface, a set of rules and protocols that allow different software applications to communicate with each other. |
 | **Database** | A collection of data that is organized so that it can be easily accessed, managed, and updated. |
 | **SQL** | Structured Query Language, a programming language used to manage and manipulate relational databases. |

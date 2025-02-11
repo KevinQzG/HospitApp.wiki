@@ -1,5 +1,3 @@
->**Languages:** [English](Home) | [Español](0-Casa)
-
 >Welcome to the Hospitapp wiki!
 
 <p align="center">
