@@ -203,6 +203,12 @@ The meetings information was stored in the [Meeting Page](./Meetings.md) of the 
 
 ## 5. Prototypes/Mockups
 
+![HospitApp Main Page Image](./img/Deliverable%200/Product%20Definition/HospitApp%20Main%20Page.png)
+*[Play Mode Prototype Link](https://www.figma.com/proto/X2bLzUH06g083rj9HzJVED/HospitAPP?node-id=1-220&p=f&t=Y1TPCuM7GgPPHvyn-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A220)*
+
+*[Editor Mode Prototype Link](https://www.figma.com/design/X2bLzUH06g083rj9HzJVED/HospitAPP?node-id=1057-59&t=KYonrZpPWNcwPk2z-1)*
+
+
 ## 6. Prototype Acceptation Tests
 
 | User Story ID or Functional Requirement - Acceptance Criteria | Scene | Test Steps | Expected Result | Actual Result | Pass/Fail | Comments |
@@ -217,7 +223,7 @@ The meetings information was stored in the [Meeting Page](./Meetings.md) of the 
 | **FR06-01** | The system must ensure the following fields are included in the form. | 1. Go to the main page<br>2. Click on the search button<br>3. Click on the "Ir Al Formulario de Solicitud" button. | The system must display a form to submit with the information of an IPS which doesn't currently exist in HospitApp. |  | Pass/Fail |  |
 | **FR07-02** | The system must display a promotion request form. | 1. Go to the main page<br>2. Click on the search button<br>3. Click on the "Solicitar Patrocinio" button. | The system must display a form to submit with the information of an IPS to request a promotion. |  | Pass/Fail |  |
 | **FR08-01** | The system must display a button for Waze and Google Maps in the selected IPS details page. | 1. Go to the main page<br>2. Click on the search button<br>3. Click the "Más Información" button on the "Hospital San Vicente" item of the list.<br> | The system must display 2 buttons to redirect to Waze and Maps. |  | Pass/Fail |  |
-| **FR09-01** | The system must provide an option in the IPS list to select the promotion rank. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br> | The system must display a list of existing IPSs and a button to promote each listed IPS. |  | Pass/Fail |  |
+| **FR09-01** | The system must provide an option in the IPS list to select the promotion rank. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br>4. Click on the "Hospital San Vicente" name. | The system must display the information about the San Vicente Hospital with a section to promote this hospital |  | Pass/Fail |  |
 | **FR10-01** | The system must redirect the administrator to the admin page upon successful login. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br> | The system must display a list of existing IPSs. Which is the main page of the administrator. |  | Pass/Fail |  |
-| **FR11-01** | The system must allow the administrator to view a list of all IPSs. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br> | The system must display a list of existing IPS, a button to create new ones and buttons for each listed IPS to delete, edit and promote |  | Pass/Fail |  |
-| **FR12-01** | The system must allow the administrator to view a list of all IPSs. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br>4. Click on the "Reseñas" button in the navbar | The system must display a list of all the existing reviews for each IPS with the following items: rate, comment, IPS and delete button |  | Pass/Fail |  |
+| **FR11-01** | The system must allow the administrator to view a list of all IPSs. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br>4. Click on the "Hospital San Vicente" name.  | The system must display a button to create new ones in the main admin page and buttons to delete, edit and promote in the San Vicente Hospital View |  | Pass/Fail |  |
+| **FR12-01** | The system must allow the administrator to delete a review from the list. | 1. Go to the main page<br>2. Click on the "Iniciar Sesión" button<br>3. Click on the "Google" button<br>4. Click on the "Hospital San Vicente" name. | The system must display a list of all the existing reviews for the selected IPS with the following items: rate, comment, IPS and delete button |  | Pass/Fail |  |
