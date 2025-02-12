@@ -6,6 +6,7 @@ This page works as the repository for all the gathered information from each mee
     - [First Meeting](#first-meeting)
     - [Second Meeting](#second-meeting)
     - [Third Meeting](#third-meeting)
+    - [Fourth Meeting](#fourth-meeting)
 
 # Sprint 0
 
@@ -75,5 +76,33 @@ Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
 ### Evidence
 
 ![Meeting in EAFIT Picture](./img/Meetings/3/Meeting%203.jpeg)
+
+<br>
+
+## Fourth Meeting
+
+### Date and Time
+
+- February 12, 2025 from 9 AM to 10:30 AM.
+
+### Techniques or Tools
+
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+
+We didn't have any conflicts during this meeting. We just discussed about the progress of each member of the team about the sprint 0 and we team up to finish the c4 model and the component diagram. 
+
+### Subject
+
+We had this meeting to discuss the progress of each member of the team about the sprint 0. We team up to finish the c4 model and the component diagram. Also we prepared the presentation for the sprint 0 review.
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+![Meeting in EAFIT Picture](./img/Meetings/4/Meeting.jpeg)
 
 <br>

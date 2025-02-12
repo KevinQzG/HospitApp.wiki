@@ -13,6 +13,7 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 ---
 
 ## 📖 Table of Contents  
+- [Collaborators](#collaborators)
 - [Problem Statement](#problem-statement)  
 - [Solution: HospitApp](#solution-hospitapp)  
   - [Features & Functionalities](#features--functionalities)  
@@ -22,6 +23,18 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 - [Architectural Basis](1-Architectural-Basis)
 - [Retrospective](Retrospective)
 - [Meetings](Meetings)
+- [Sprint Presentation](#Sprint-Presentation)
+
+---
+
+## Collaborators
+
+| Name              | Role               | Contact |
+|------------------|------------------|---------|
+| **Luis Carlos Castro**     | [Product Owner]        | [Email](mailto:luiscarlos3007@hotmail.com) |
+| **Kevin Quiroz**     | [Programmer/UX-UI Designer]        | [GitHub](https://github.com/KevinQzG)  |
+| **Juan Felipe Restrepo**     | [Scrum Master/Tester]        | [GitHub](https://github.com/JuanFelipeRestrepoBuitrago) |
+| **Julián Mejía**     | [Architect/Programmer]| [GitHub](https://github.com/Julimejia) |
 
 ---
 
@@ -86,13 +99,13 @@ HospitApp ensures **faster and more informed medical access** by helping users:
 
 ---
 
-## Collaborators
+## Sprint Presentation
 
-| Name              | Role               | Contact |
-|------------------|------------------|---------|
-| **Luis Carlos Castro**     | [Product Owner]        | [Email](mailto:luiscarlos3007@hotmail.com) |
-| **Kevin Quiroz**     | [Programmer/UX-UI Designer]        | [GitHub](https://github.com/KevinQzG)  |
-| **Juan Felipe Restrepo**     | [Scrum Master/Tester]        | [GitHub](https://github.com/JuanFelipeRestrepoBuitrago) |
-| **Julián Mejía**     | [Architect/Programmer]| [GitHub](https://github.com/Julimejia) |
+
+### Sprint 0
+
+[Link to Sprint 0 Presentation](https://www.canva.com/design/DAGe5gnejhY/0JQDij0LV4bouGdmqztPvA/edit?utm_content=DAGe5gnejhY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+
 
 

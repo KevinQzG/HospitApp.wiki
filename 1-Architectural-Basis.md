@@ -15,9 +15,7 @@
     - [4.2. Entity-Relationship Diagram](#42-entity-relationship-diagram)
     - [4.3. Architecture Diagram](#43-architecture-diagram)
 
-## 1. Scope
-
-## Scope  
+## 1. Scope 
 
 We define the scope of HospitApp as the set of functionalities that the application is expected to have. Below are the expected features of the application:  
 

@@ -142,7 +142,7 @@ HospitApp offers **a smart, user-friendly, and real-time solution** that allows 
 | **Prototype** | A model or mockup of the platform that allows the stakeholders to see how it will look and work. |
 | **Mockup** | A visual representation of the platform that shows the layout, design, and functionality. |
 | **User Story Mapping** | A technique that helps to organize and prioritize the user stories of the platform. |
-| **API** | Application Programming Interface, a set of rules and protocols that allow different software applications to communicate with each other. |
+| **API** | Application Programming Interface,git a set of rules and protocols that allow different software applications to communicate with each other. |
 | **Database** | A collection of data that is organized so that it can be easily accessed, managed, and updated. |
 | **SQL** | Structured Query Language, a programming language used to manage and manipulate relational databases. |
 | **NO-SQL** | Not Only SQL, a type of database that provides a mechanism for storage and retrieval of data that is modeled in means other than the tabular relations used in relational databases. |
