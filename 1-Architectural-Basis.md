@@ -128,7 +128,8 @@ HTML - CSS
 
 ### 3.5. Frameworks
 
-Next Js 
+*Next Js*
+
 ![next](https://github.com/user-attachments/assets/37734782-d8f7-4628-883f-363ad1f1abff)
 
 ## 4. Architectural Diagrams
