@@ -36,6 +36,8 @@ We define the scope of HospitApp as the set of functionalities that the applicat
 
 ## 2. Components Description
 
+![C4 drawio](https://github.com/user-attachments/assets/8dcda19b-5d4d-4bff-9ea7-8bb4f52b79bc)
+
 ## 3. Used Architectural Style
 
 3 layers architecture 
