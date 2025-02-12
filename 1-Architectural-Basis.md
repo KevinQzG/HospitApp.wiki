@@ -40,20 +40,105 @@ We define the scope of HospitApp as the set of functionalities that the applicat
 
 ## 3. Used Architectural Style
 
+3 layers architecture 
+
 ### 3.1. Application Type
+
+Web app PWA
 
 ### 3.2. Architectural Style
 
+3 layers 
+
 ### 3.3. Programming Languages
+
+Type script
+HTML - CSS 
 
 ### 3.4. Technical Aspects
 
+
+1. *Variable Naming: Use **snake\_case* for all variables and function names, except for constants, which should be in *SCREAMING\_SNAKE\_CASE*.
+
+   and for const shoud be like this \_CONST
+
+   javascript
+   const _API_URL = "https://api.example.com";
+   const _MAX_RETRIES = 3;
+   let user_session = getSession();
+   
+
+2. *Constants*: All constants must be declared in SCREAMING_SNAKE_CASE and should be stored in configuration files whenever possible.
+
+   javascript
+   export const DB_CONNECTION_STRING = "mongodb://localhost:27017/mydb";
+   
+
+3. *Componentization: It is recommended to **divide the UI into reusable components* inside the components/ folder.
+
+   javascript
+   import Button from "@/components/Button";
+   
+
+4. *Code and Comments in English: All code and comments must be written in **English* to ensure consistency and maintainability.
+
+   javascript
+   // Fetch user data from API
+   
+
+5. *Folder Structure*:
+
+   - All folder names *must start in lowercase*.
+   - Use a *layered structure* (components/, services/, utils/, pages/, etc.).
+
+
+
+   plaintext
+   ├── app/
+        ├──folder/
+	    ├──page
+   ├── components/
+   ├── services/
+   ├── utils/
+   ├── pages/
+   ├── styles/
+   ├── hooks/
+   ├── pages/
+        ├── api/
+
+   
+   
+
+6. *Reusable Functions*:
+
+   - Common methods like database connections should be placed in services/ or lib/.
+
+   javascript
+   import { db_connect } from "@/services/db";
+   
+
+7. *Organized Imports*:
+
+   - Use absolute imports from the root (@/ instead of ../).
+   - Avoid absolute imports for internal files.
+
+   javascript
+   import { db_connect } from "@/services/db";
+   import { get_session } from "next-auth/react";
+
 ### 3.5. Frameworks
+
+Next Js 
+![next](https://github.com/user-attachments/assets/37734782-d8f7-4628-883f-363ad1f1abff)
 
 ## 4. Architectural Diagrams
 
 ### 4.1. Class Diagram
 
+![Model](https://github.com/user-attachments/assets/3fbbc114-06e4-40ef-addf-b7c4df061396)
+
+
 ### 4.2. Entity-Relationship Diagram
 
 ### 4.3. Architecture Diagram
+![Architecture drawio](https://github.com/user-attachments/assets/82b99918-81d1-4402-8510-b3a8531c86ae)
