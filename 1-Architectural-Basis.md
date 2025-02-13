@@ -140,6 +140,7 @@ HTML - CSS
 
 
 ### 4.2. Entity-Relationship Diagram
+![Untitled diagram-2025-02-13-141943](https://github.com/user-attachments/assets/fdb9c376-3898-4098-ae45-f672f599529d)
 
 ### 4.3. Architecture Diagram
 ![Architecture drawio](https://github.com/user-attachments/assets/82b99918-81d1-4402-8510-b3a8531c86ae)
