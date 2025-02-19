@@ -106,3 +106,31 @@ Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
 ![Meeting in EAFIT Picture](./img/Meetings/4/Meeting.jpeg)
 
 <br>
+
+# Sprint 1
+
+## Fifth Meeting
+
+### Date and Time
+
+- February 19, 2025 from 9 AM to 10:30 AM.
+
+### Techniques or Tools
+
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+
+We didn't have any conflicts during this meeting. We just discussed about the things we have to do in the sprint 1 and tasks before starting with user stories, like the database normalization.
+
+### Subject
+
+We had this meeting to discuss the things we have to do in the sprint 1 and tasks before starting with user stories, like the database normalization. We also discussed about the user stories that we have to develop for the sprint 1.
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+![Meeting in EAFIT Picture](./img/Meetings/5/Meeting.jpeg)
