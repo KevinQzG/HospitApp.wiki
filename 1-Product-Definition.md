@@ -215,7 +215,7 @@ The meetings information was stored in the [Meeting Page](./Meetings.md) of the 
 
 ## 6. Prototype Acceptation Tests
 
-The evidence of the client's approval of the prototype can be found in the [Pruebas de Aceptación de Prototipo](Pruebas%20de%20Aceptación%20de%20Prototipo.xlsx) file.
+The evidence of the client's approval of the prototype can be found in the [Pruebas de Aceptación de Prototipo](https://github.com/KevinQzG/HospitApp/blob/main/docs/Pruebas%20de%20Aceptacio%CC%81n%20de%20Prototipo.xlsx) file.
 
 | User Story ID or Functional Requirement - Acceptance Criteria | Scene | Test Steps | Expected Result | Actual Result | Pass/Fail | Comments |
 |------------------|------------------|---------|---------|---------|---------|---------|
