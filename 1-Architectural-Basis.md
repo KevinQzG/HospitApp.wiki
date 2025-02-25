@@ -92,7 +92,7 @@ HTML - CSS
    - Use a *layered structure* (components/, services/, utils/, pages/, etc.).
 
 
-
+```bash
    plaintext
    ├── app/
         ├──folder/
@@ -105,7 +105,7 @@ HTML - CSS
    ├── hooks/
    ├── pages/
         ├── api/
-
+```
    
    
 
