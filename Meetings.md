@@ -134,3 +134,58 @@ Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
 ### Evidence
 
 ![Meeting in EAFIT Picture](./img/Meetings/5/Meeting.jpeg)
+
+## Sixth Meeting
+
+### Date and Time
+
+- February 24, 2025 from 2 PM to 2:30 PM.
+
+### Techniques or Tools
+
+- **Interview**. We used a video call to meet, the platform was Microsoft Teams.
+
+### Conflict
+
+We didn't have any conflicts during this meeting. This meeting was very productive because our architect, Julian, explained to us the defined architecture for the project and how we will implement it.
+
+### Subject
+
+We had this meeting to discuss the technical aspects that we have to take into account for the development of the application and how we will implement them. We talked about the folder structure of the project and which is the first step to start with the user stories. We finally decided to develop the database first and its connection with the backend. Furthermore, we shared what we already knew about next.js.
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+[Meeting Recording Link](https://teams.microsoft.com/l/meetingrecap?driveId=b%21ATTTKKD_CEeq_49u38kqpkDoiu8w0_NMliDoK3Ev1eyqjy7Tir6eTZXVCFyndsQp&driveItemId=01TVKQTDXXQGAKEZB6ZVG2T2N653BUMIPY&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fjdmejiao1_eafit_edu_co%2FEfeBgKJkPs1Nqem-7sNGIfgBUfvh6P64SADh8eD7QTA3bQ&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fjdmejiao1_eafit_edu_co%2FEfeBgKJkPs1Nqem-7sNGIfgBUfvh6P64SADh8eD7QTA3bQ&threadId=19%3Ameeting_NTUyMzUzYjMtNjU3Mi00ZjZhLWI3ZGItMjRlN2QxM2ZlNWY1%40thread.v2&organizerId=cebc30f4-d83e-4012-b4fe-124434beb3c4&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=3930aa48-97e6-4cad-944c-acbcc442cf0d&threadType=Meeting&meetingType=MeetNow&subType=RecapSharingLink_RecapChiclet)
+
+## Seventh Meeting
+
+### Date and Time
+
+- February 26, 2025 from 9 AM to 9:30 AM.
+
+### Techniques or Tools
+
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+
+While we were making tests and implementing an API endpoint, we had a conflict with the database connection. We solved it by checking the connection string and the database configuration. After that, Julian took the task of developing an API endpoint to test the connection as example for the rest of the team.
+
+### Subject
+
+We had this meeting to discuss the progress of the database and the backend connection. We also programmed an example of an API endpoint to test the connection, which failed and Julian took the task of developing it. Additionally, we fixed the connection string and the database configuration, which was the cause of the problem.
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+We didn't take any picture during this meeting. Nevertheless, we have the code that we developed during the meeting. We attach the link to the pull request that we created for this task in the meeting.
+
+[Pull Request Link](https://github.com/KevinQzG/HospitApp/pull/25)
+
