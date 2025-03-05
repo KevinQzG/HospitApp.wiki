@@ -189,3 +189,29 @@ We didn't take any picture during this meeting. Nevertheless, we have the code t
 
 [Pull Request Link](https://github.com/KevinQzG/HospitApp/pull/25)
 
+## Eighth Meeting
+
+### Date and Time
+
+- March 5, 2025 from 9 AM to 9:30 AM.
+
+### Techniques or Tools
+
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+
+We didn't have any conflicts during this meeting. We just discussed about the progress of the user stories and the tasks that we have to do for the next meeting.
+
+### Subject
+
+We had this meeting to discuss the progress of the user stories and the documents that each one have to do for the next meeting. The first part of the meeting was very technical, because we discussed about the finished requirements, how can we use their code to develop the missing requirements and how Kevin can use the basic structure of the frontend to accomplish the not functional requirements, usability and accessibility. Juan Felipe told Julian, where should we put the code for the waze and google maps API. In addition, we discussed about the documents that we have to do for the delivery of the sprint 1, which are the business plan, the test plan and the software quality document.
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+![Meeting in EAFIT Picture](./img/Meetings/6/Meeting.jpeg)
+
