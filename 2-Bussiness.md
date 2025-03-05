@@ -85,7 +85,7 @@ HospitApp stands out by **combining EPS filtering, specialized hospital search, 
 
 ---
 
-## 📌 Business Description
+## Business Description
 
 ### **History and Background**
 HospitApp was created to address **the challenges of hospital accessibility in Colombia**. Many patients struggle to find **appropriate medical facilities**, causing delays in treatment. By combining **real-time data with smart search filters**, HospitApp makes **healthcare access faster and more efficient**.
