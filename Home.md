@@ -22,6 +22,7 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 - [Product Definition](1-Product-Definition.md)
 - [Architectural Basis](1-Architectural-Basis.md)
 - [Business Plan](2-Bussiness.md)
+- [QA and Testing Sprint 1](QA-Testing-Sprint-1.md)
 - [Retrospective](Retrospective)
 - [Meetings](Meetings)
 - [Sprint Presentation](#Sprint-Presentation)
