@@ -25,7 +25,7 @@
       - [**Strengths and Weaknesses of Competitors**](#strengths-and-weaknesses-of-competitors)
       - [**How HospitApp Stands Out**](#how-hospitapp-stands-out)
   - [Product or Service](#product-or-service)
-    - [**Product Description**](#product-description)
+    - [**Service Description**](#service-description)
     - [**Value Proposition**](#value-proposition)
   - [Financials](#financials)
     - [**Financial Projections**](#financial-projections)
@@ -108,6 +108,8 @@ HospitApp was created to address **the challenges of hospital accessibility in C
 - **75% of patients** search for information online before visiting a medical facility.
 - Over **10.6 million Colombians** live more than **1 hour away** from essential medical services.
 
+![output](https://github.com/user-attachments/assets/b19bc1d9-4419-4a15-967e-060f3b19b5a4)
+
 ### **Market Segmentation**
 - **Urban patients:** Insured individuals looking for specialized care.
 - **Rural communities:** Limited hospital access requiring **navigation support**.
@@ -148,7 +150,7 @@ HospitApp combines the strengths of navigation platforms with **real-time hospit
 
 ## Product or Service
 
-### **Product Description**
+### **Service Description**
 HospitApp provides **an intuitive platform** that allows users to:
 1. **Search for hospitals by specialty, insurance, and distance.**
 2. **Filter results** based on user preferences.
@@ -162,18 +164,44 @@ HospitApp provides **an intuitive platform** that allows users to:
 
 ---
 
-## Financials
+## Financials  
 
-### **Financial Projections**
-- **Year 1:** Loss of **COP 180M** *(investment phase)*.
-- **Year 2:** Revenue of **COP 120M**, narrowing losses.
-- **Year 3:** Revenue of **COP 300M**, break-even achieved.
+### **Financial Projections**  
+- **Year 1:** Loss of **COP 40M** *(investment phase, no revenue yet)*.  
+  - **COP 20M** in product development *(backend, frontend, database, hosting, and security)*.  
+  - **COP 10M** in marketing *(website, social media, basic ads, branding)*.  
+  - **COP 7M** in operations *(domain, hosting, basic software, legal setup)*.  
+  - **COP 3M** in taxes and compliance *(business registration, accounting, data protection legalities)*.  
 
-### **Funding Needs**
-- **COP 300-400M** investment for:
-  - **Product Development (40%)**
-  - **Marketing & Growth (25%)**
-  - **Operations & Salaries (25%)**
-  - **Contingency & Compliance (10%)**
+- **Year 2:** Revenue of **COP 50M**, reducing losses.  
+  - **COP 20M** in product improvements *(performance upgrades, bug fixes, new features)*.  
+  - **COP 15M** in marketing and growth *(ads, SEO, social media campaigns, partnerships)*.  
+  - **COP 10M** in operations *(customer support, improved hosting, basic salaries for the team)*.  
+  - **COP 5M** in taxes and social security *(income tax, legal compliance fees, security policies)*.  
 
+- **Year 3:** Revenue of **COP 100M**, reaching break-even.  
+  - **COP 40M** in expansion *(scaling infrastructure, adding more features, UX/UI optimization)*.  
+  - **COP 25M** in marketing and growth *(expanding brand reach, paid ads, partnerships with clinics and hospitals)*.  
+  - **COP 20M** in operations and salaries *(part-time developer salaries, customer support team, business operations)*.  
+  - **COP 15M** in taxes and regulations *(income tax, legal compliance, employee contributions)*.  
+
+---
+
+### **Funding Needs – COP 80-100M**  
+- **Product Development (40%) – COP 32-40M**  
+  - **COP 25M** in software development *(Next.js frontend, NestJS backend, database, APIs, security measures)*.  
+  - **COP 10M** in infrastructure *(cloud services, hosting, domain, performance optimization)*.  
+
+- **Marketing & Growth (25%) – COP 20-25M**  
+  - **COP 10M** in digital advertising *(Google Ads, Facebook Ads, influencer marketing, SEO)*.  
+  - **COP 5M** in partnerships *(clinics, hospitals, insurance companies, medical influencers)*.  
+  - **COP 5M** in branding and materials *(website redesign, promotional content, media presence)*.  
+
+- **Operations & Salaries (25%) – COP 20-25M**  
+  - **COP 15M** in basic salaries *(team of 4, part-time work, reinvestment in growth)*.  
+  - **COP 5M** in tools and software *(cloud storage, management tools, design software, accounting software)*.  
+
+- **Contingency & Compliance (10%) – COP 8-10M**  
+  - **COP 5M** in legal compliance *(business registration, Habeas Data protection, consulting fees)*.  
+  - **COP 3M** in emergency fund *(unexpected costs, additional tax obligations, legal advisory)*.  
 ---
