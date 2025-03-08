@@ -46,9 +46,47 @@ For the unit testing, we used the Jest framework to test the backend of the appl
 
 ## Non-Functional Testing or Usability Testing
 
-[Usability Test Form](https://forms.gle/7)
+### Usability LightHouse
 
-We implemented a form to collect feedback from users about the application. The form was created by Juan Felipe Restrepo. We collected feedback from N users, this is the main feedback and data collected:
+
+![Usability LightHouse Results](./img/Deliverable%201/testing/usability-lighthouse-results.png)
+
+### Usability Test Form
+
+[Usability Test Form](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-9kU1oJmNcZFlJD1IaX516RUMEZMUEZHUE1ZUDRNVUk3U0RMOFRMMFhDWi4u)
+
+We implemented a form to collect feedback from users about the application. The form was created by Juan Felipe Restrepo. We asked the user to rate his experience from 1 to 5, where 1 is the worst experience and 5 is the best experience. We also asked the user to provide feedback about the application with optional comments for each rating. The form was shared with friends and family to collect feedback.
+
+#### User-Centered Design
+
+We used the form for knowing the user's opinion about the usability of the application. This section of the form focuses on the easiness of the application, if a user was able to use the application without any help. Not only that, but also if the user was able to find the information that he was looking for. These section asks the user to rate the process of finding an IPS, the process of filtering IPSs, the process of logging in, and the process of signing up.
+
+![Preview User-Centered Design](./img/Deliverable%201/testing/design-form.png)
+
+#### Creativity and Innovation
+
+This section of the form focuses on the creativity and innovation of the application. This section asks the user to rate the first impression of the application, the innovation of the application, and the creativity of the application.
+
+![Preview Creativity and Innovation](./img/Deliverable%201/testing/creativity-form.png)
+
+#### Viability
+
+This section of the form focuses on the viability of the application. This section asks the user to rate the usefulness of the application, the viability of the application, the realism of the application, and the potential of the application.
+
+![Preview Viability](./img/Deliverable%201/testing/viability-form.png)
+
+#### Esthetics Quality of the Application
+
+This section of the form focuses on the esthetics quality of the application. This section asks the user to rate the esthetics quality of the application, the visual design of the application, the visual appeal of the application and the ux/ui design of the application.
+
+![Preview Esthetics Quality of the Application](./img/Deliverable%201/testing/esthetics-form.png)
+
+#### Results
+
+The results of the form were collected and analyzed by Juan Felipe Restrepo. The results were positive, with an average rating of 4.5 out of 5. The feedback was shared with the team to improve the application.
+
+![Reported Results](./img/Deliverable%201/testing/results-form.png)
+[Excel with Reported Results](https://github.com)
 
 # Error Reporting 
 
