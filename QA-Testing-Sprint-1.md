@@ -61,6 +61,7 @@ For the unit testing, we used the Jest framework to test the backend of the appl
 ### Usability LightHouse
 
 For every page or route of the application, we used the LightHouse tool to test the usability of the application. The tests were performed by Kevin Quiroz and Juan Felipe Restrepo. Every page was with perfect results 100% in all the categories, except for the IPS results page, which had a 98% in the performance category. The results were shared with the team to improve the application.
+
 ![Usability LightHouse Results](./img/Deliverable%201/testing/usability-lighthouse-results.jpeg)
 
 ### Usability Test Form
@@ -91,7 +92,7 @@ This section of the form focuses on the viability of the application. This secti
 
 This section of the form focuses on the esthetics quality of the application. This section asks the user to rate the esthetics quality of the application, the visual design of the application, the visual appeal of the application and the ux/ui design of the application.
 
-![Preview Esthetics Quality of the Application](./img/Deliverable%201/testing/esthetics-form.png)
+![Preview Esthetics Quality of the Application](./img/Deliverable%201/testing/ux-form.png)
 
 #### Results
 
