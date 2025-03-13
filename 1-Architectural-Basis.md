@@ -136,11 +136,11 @@ HTML - CSS
 
 ### 4.1. Class Diagram
 
-![Model](https://github.com/user-attachments/assets/3fbbc114-06e4-40ef-addf-b7c4df061396)
+![Model](https://www.mermaidchart.com/raw/d30a47d4-11fc-4d94-9902-a7782aabc3cb?theme=dark&version=v0.1&format=svg)
 
 
 ### 4.2. Entity-Relationship Diagram
-![Untitled diagram-2025-02-24-180334](https://github.com/user-attachments/assets/303aed72-aae7-4ad7-974e-45999bbcd641)
+![Untitled diagram-2025-02-24-180334](https://www.mermaidchart.com/raw/716b1c80-f9a0-49a3-b165-a29acf7c06a9?theme=dark&version=v0.1&format=svg)
 
 
 ### 4.3. Architecture Diagram
