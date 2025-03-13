@@ -231,7 +231,9 @@ We didn't have any conflicts during this meeting. We showed the results of the s
 
 ### Subject
 
-We had this meeting to show the results of the sprint 1 to our client. We showed him the database, the backend and the frontend that we developed. He was very happy with the progress that we made and he gave us some feedback about the application. He also gave suggestions
+We had this meeting to show the results of the sprint 1 to our client. We showed him the database, the backend and the frontend that we developed. He was very happy with the progress that we made and he gave us some feedback about the application. He also gave suggestions about the usability tests we developed in terms of demographic and psychographic segmentation.
+
+We also discussed a bit about a retrospective of the sprint 1 and we agreed that we have to improve our time management skills and our clean architecture knowledge. We also agreed that we have to improve our communication with the client and our presentation skills to make it more engaging and interactive.
 
 ### Participants
 
