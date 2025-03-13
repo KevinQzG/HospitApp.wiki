@@ -72,7 +72,7 @@ HospitApp competes with existing platforms that offer medical information, navig
 |----------------------------|---------------|-------------|----------------|----------------|----------------|
 | **EPS Filtering**          | ✅ Yes        | ❌ No       | ❌ No          | ❌ No          | ❌ No          |
 | **Specialized Hospital Search** | ✅ Yes | ❌ No | ❌ No | ❌ No | ❌ No |
-| **Navigation Assistance**   | ✅ Yes        | ❌ No       | ❌ No          | ❌ No          | ✅ Yes         |
+| **Navigation Assistance**   | ✅ Yes        | ❌ No       | ❌ No          | ✅ Yes          | ✅ Yes         |
 | **User Reviews & Ratings**  | ✅ Yes        | ❌ No       | ❌ No          | ✅ Yes         | ✅ Yes         |
 | **Real-Time Hospital Data** | ✅ Yes        | ❌ No       | ❌ No          | ❌ No          | ❌ No          |
 
