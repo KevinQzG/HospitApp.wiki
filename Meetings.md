@@ -215,3 +215,32 @@ Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
 
 ![Meeting in EAFIT Picture](./img/Meetings/6/Meeting.jpeg)
 
+## Ninth Meeting
+
+### Date and Time
+
+- March 12, 2025 from 6:30 PM to 7 PM.
+
+### Techniques or Tools
+
+**Interview**. We used a video call to meet, the platform was Google Meet.
+
+### Conflict
+
+We didn't have any conflicts during this meeting. We showed the results of the sprint 1 to our client and he was very happy with the progress that we made.
+
+### Subject
+
+We had this meeting to show the results of the sprint 1 to our client. We showed him the database, the backend and the frontend that we developed. He was very happy with the progress that we made and he gave us some feedback about the application. He also gave suggestions
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz, Julián Mejía and the client, Luis Carlos Castro.
+
+### Evidence
+
+![Meeting Picture Horizontal](./img/Meetings/9/Meeting-Horizontal.jpeg)
+![Meeting Picture Vertical](./img/Meetings/9/Meeting-Vertical.jpeg)
+
+
+
