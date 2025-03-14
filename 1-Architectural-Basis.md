@@ -84,6 +84,7 @@ HTML - CSS
 
    javascript
    // Fetch user data from API
+
    
 
 5. *Folder Structure*:
@@ -106,8 +107,11 @@ HTML - CSS
    ├── pages/
         ├── api/
 ```
+
+*Justification for Using ESLint*
    
-   
+We will use ESLint as a static code analyzer because we consider it a useful tool that is easy to implement yet robust enough for our project. It helps enforce coding standards, catch potential errors early, and improve overall code quality, making our development process more efficient and maintainable.
+
 
 6. *Reusable Functions*:
 
