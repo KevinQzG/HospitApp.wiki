@@ -25,9 +25,9 @@ For the unit testing, we used the Jest framework to test the backend of the appl
 
 ## Static Code Analyzer
 
-We implemented ESLint as our static code analyzer which executes when a pull request for merging to the main branch is uploaded or a merge to the main branch is uploaded. 
+We implemented ESLint as our static code analyzer which executes when a pull request for merging to the main branch is uploaded or a merge to the main branch is uploaded. Reports of this tool can be watched at the following page: [ESLint Reports](https://github.com/KevinQzG/HospitApp/actions/workflows/eslint.yml)
 
-This was the [last report](https://github.com/KevinQzG/HospitApp/actions/runs/13858566295) of this tool for this sprint. We had a lot of errors reported by this tool, which we will correct for the next sprint.  
+This was the [last report](https://github.com/KevinQzG/HospitApp/actions/runs/13858566295) of this tool for this sprint. We had a lot of errors reported by this tool, which we will correct for the next sprint. 
 
 ## Functional Testing
 
