@@ -1,10 +1,7 @@
 >Welcome to the Hospitapp wiki!
-
 <p align="center">
-  <img width="250" alt="HospitApp Logo" src="https://github.com/user-attachments/assets/10a594b5-f8d9-4202-bc05-bc31027e7206">
+  <img src="https://github.com/user-attachments/assets/1b3cdfa2-f149-4a87-a2fa-212c361d7546" alt="icon-192x192">
 </p>
-
-
 
 # 📌 HospitApp
 
