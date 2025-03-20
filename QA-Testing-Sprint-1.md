@@ -17,17 +17,17 @@
 
 ## Unit Testing
 
-For the unit testing, we used the Jest framework to test the backend of the application. The tests were written by Juan Felipe Restrepo. Julián Mejía also wrote some tests for his respective user stories. The tests were written for the following user stories:
+For the unit testing, we used the Jest framework to test the backend of the application. The tests were written by Juan Felipe Restrepo. Julián Mejía also wrote some tests for his respective user stories. The tests were written for the following user stories:                                                                                                                                       
+
+### Results
+
+![Unit Testing Results](./img/Deliverable%201/testing/unit-testing-results.png)
 
 ## Static Code Analyzer
 
 We implemented ESLint as our static code analyzer which executes when a pull request for merging to the main branch is uploaded or a merge to the main branch is uploaded. 
 
-This was the [last report](https://github.com/KevinQzG/HospitApp/actions/runs/13858566295) of this tool for this sprint. We had a lot of errors reported by this tool, which we will correct for the next sprint.                                                                                                                                         
-
-### Results
-
-![Unit Testing Results](./img/Deliverable%201/testing/unit-testing-results.png)
+This was the [last report](https://github.com/KevinQzG/HospitApp/actions/runs/13858566295) of this tool for this sprint. We had a lot of errors reported by this tool, which we will correct for the next sprint.  
 
 ## Functional Testing
 
