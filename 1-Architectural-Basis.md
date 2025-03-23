@@ -76,11 +76,11 @@ import Button from "@/components/Button";
 
 ```
 
-5. *Folder Structure*:
+```bash
+*Folder Structure*:
 
    - All folder names *must start in lowercase*.
    - Use a *layered structure* (components/, services/, utils/, pages/, etc.).
-
 
    plaintext
    ├── app/
@@ -94,7 +94,7 @@ import Button from "@/components/Button";
    ├── hooks/
    ├── pages/
         ├── api/
-
+```
 
 *Justification for Using ESLint*
    
