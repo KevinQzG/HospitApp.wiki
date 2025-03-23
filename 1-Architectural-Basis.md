@@ -74,12 +74,14 @@ export const DB_CONNECTION_STRING = "mongodb://localhost:27017/mydb";
 
 import Button from "@/components/Button";
 
+```
+
 5. *Folder Structure*:
 
    - All folder names *must start in lowercase*.
    - Use a *layered structure* (components/, services/, utils/, pages/, etc.).
 
-```bash
+
    plaintext
    ├── app/
         ├──folder/
@@ -92,7 +94,7 @@ import Button from "@/components/Button";
    ├── hooks/
    ├── pages/
         ├── api/
-```
+
 
 *Justification for Using ESLint*
    
