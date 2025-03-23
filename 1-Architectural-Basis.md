@@ -57,41 +57,28 @@ HTML - CSS
 
 ### 3.4. Technical Aspects
 
+## Variable Naming, Constants, and Componentization
+- Use **camelCase** for variables and function names.
+- Use **PascalCase** for React components.
+- Use **SCREAMING_SNAKE_CASE** for constants.
+- All constants must be declared in **SCREAMING_SNAKE_CASE** and stored in **configuration files** whenever possible.
+- Use **PascalCase** for React components and place them inside the `/components/` folder.
 
-1. *Variable Naming: Use **snake\_case* for all variables and function names, except for constants, which should be in *SCREAMING\_SNAKE\_CASE*.
+### ✅ Examples:
+```typescript
+const API_URL = "https://api.example.com";
+const MAX_RETRIES = 3;
+let userSession = getSession();
 
-   and for const shoud be like this \_CONST
+export const DB_CONNECTION_STRING = "mongodb://localhost:27017/mydb";
 
-   javascript
-   const _API_URL = "https://api.example.com";
-   const _MAX_RETRIES = 3;
-   let user_session = getSession();
-   
+import Button from "@/components/Button";
 
-2. *Constants*: All constants must be declared in SCREAMING_SNAKE_CASE and should be stored in configuration files whenever possible.
-
-   javascript
-   export const DB_CONNECTION_STRING = "mongodb://localhost:27017/mydb";
-   
-
-3. *Componentization: It is recommended to **divide the UI into reusable components* inside the components/ folder.
-
-   javascript
-   import Button from "@/components/Button";
-   
-
-4. *Code and Comments in English: All code and comments must be written in **English* to ensure consistency and maintainability.
-
-   javascript
-   // Fetch user data from API
-
-   
-
+  
 5. *Folder Structure*:
 
    - All folder names *must start in lowercase*.
    - Use a *layered structure* (components/, services/, utils/, pages/, etc.).
-
 
 ```bash
    plaintext
