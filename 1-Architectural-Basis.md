@@ -74,7 +74,6 @@ export const DB_CONNECTION_STRING = "mongodb://localhost:27017/mydb";
 
 import Button from "@/components/Button";
 
-  
 5. *Folder Structure*:
 
    - All folder names *must start in lowercase*.
@@ -98,24 +97,6 @@ import Button from "@/components/Button";
 *Justification for Using ESLint*
    
 We will use ESLint as a static code analyzer because we consider it a useful tool that is easy to implement yet robust enough for our project. It helps enforce coding standards, catch potential errors early, and improve overall code quality, making our development process more efficient and maintainable.
-
-
-6. *Reusable Functions*:
-
-   - Common methods like database connections should be placed in services/ or lib/.
-
-   javascript
-   import { db_connect } from "@/services/db";
-   
-
-7. *Organized Imports*:
-
-   - Use absolute imports from the root (@/ instead of ../).
-   - Avoid absolute imports for internal files.
-
-   javascript
-   import { db_connect } from "@/services/db";
-   import { get_session } from "next-auth/react";
 
 ### 3.5. Frameworks
 
