@@ -244,5 +244,33 @@ Juan Felipe Restrepo, Kevin Quiróz, Julián Mejía and the client, Luis Carlos 
 ![Meeting Picture Horizontal](./img/Meetings/9/Meeting-Horizontal.jpeg)
 ![Meeting Picture Vertical](./img/Meetings/9/Meeting-Vertical.jpeg)
 
+# Sprint 2
+
+## Tenth Meeting
+
+### Date and Time
+
+- March 26, 2025 from 9 AM to 9:30 AM.
+
+### Techniques or Tools
+
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+
+We didn't have any conflicts during this meeting. We just discussed about the progress of the user stories and the tasks that we have to do for the next meeting.
+
+### Subject
+
+We had this meeting to discuss the progress of the user stories that each one have to do for the next meeting. We also discussed about the tasks that we have to do for the next meeting, which are the database user email index creation, the admin authentication and the user authentication with facebook and google.
+
+### Participants
+
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+
+![Meeting in EAFIT Picture](./img/Meetings/10/Meeting.jpeg)
+
 
 
