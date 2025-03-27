@@ -20,6 +20,8 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 - [Architectural Basis](1-Architectural-Basis)
 - [Business Plan](2-Bussiness)
 - [QA and Testing Sprint 1](QA-Testing-Sprint-1)
+- [QA and Testing Sprint 2](QA-Testing-Sprint-2)
+- [QA and Testing Sprint 3](QA-Testing-Sprint-3)
 - [Retrospective](Retrospective)
 - [Meetings](Meetings)
 - [Sprint Presentation](#Sprint-Presentation)
@@ -108,6 +110,10 @@ HospitApp ensures **faster and more informed medical access** by helping users:
 ### Sprint 1
 
 [Link to Sprint 1 Presentation](https://www.canva.com/design/DAGe5gnejhY/0JQDij0LV4bouGdmqztPvA/edit?utm_content=DAGe5gnejhY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+### Sprint 2
+
+[Link to Sprint 2 Presentation](https://www.canva.com/design/DAGe5gnejhY/0JQDij0LV4bouGdmqztPvA/edit?utm_content=DAGe5gnejhY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
 
