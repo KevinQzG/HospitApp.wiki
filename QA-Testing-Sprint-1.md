@@ -3,6 +3,7 @@
 ## Content Table
 
 - [Unit Testing](#unit-testing)
+- [Static Code Analyzer](#static-code-analyzer)
 - [Functional Testing](#functional-testing)
     - [Results](#results)
 - [Non-Functional Testing or Usability Testing](#non-functional-testing-or-usability-testing)
@@ -70,7 +71,7 @@ For every page or route of the application, we used the LightHouse tool to test 
 
 ![Usability LightHouse Results](./img/Deliverable%201/testing/usability-lighthouse-results.jpeg)
 
-### Usability Test Form
+### Usability and ATest Form
 
 [Usability Test Form](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-9kU1oJmNcZFlJD1IaX516RUMEZMUEZHUE1ZUDRNVUk3U0RMOFRMMFhDWi4u)
 
