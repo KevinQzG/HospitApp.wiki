@@ -155,7 +155,9 @@ This section of the form focuses on the esthetics quality of the application. Th
 The results of the form were collected and analyzed by Juan Felipe Restrepo. The results were positive, with an average rating of 4.5 out of 5. The feedback was shared with the team to improve the application.
 
 ![Reported Results](./img/Deliverable%202//testing/results-form.png)
+
 [Excel with Reported Results](https://eafit-my.sharepoint.com/:x:/g/personal/jfrestrepb_eafit_edu_co/EbvwxkvfZWxCuL-czpQOtP0B95DOUAm2Xka30Jr-Vwfg4w?e=cAC7AT)
+
 [Summary of Reported Results](https://eafit-my.sharepoint.com/:b:/g/personal/jfrestrepb_eafit_edu_co/EcWHd3aqXuxGqaF3fBrATwkBDD1XpHGeGo5p9ikCqhmeQA?e=x0mrXp)
 
 # Error Reporting 
