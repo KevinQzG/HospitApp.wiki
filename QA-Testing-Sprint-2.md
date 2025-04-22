@@ -32,15 +32,23 @@ For the unit testing, we used the Jest framework to test the backend of the appl
 
 ## Static Code Analyzer
 
-We implemented ESLint as our static code analyzer which executes when a pull request for merging to the main branch is uploaded or a merge to the main branch is uploaded. Reports of this tool can be watched at the following page: [ESLint Reports](https://github.com/KevinQzG/HospitApp/actions/workflows/eslint.yml)
-
-This was the [last report](https://github.com/KevinQzG/HospitApp/actions/runs/13858566295) of this tool for this sprint. We had a lot of errors reported by this tool, which we will correct for the next sprint. 
+We implemented ESLint as our static code analyzer which executes when a pull request for merging to the main branch is uploaded or a merge to the main branch is uploaded. Reports of this tool can be watched at the following page: [ESLint Reports](https://github.com/KevinQzG/HospitApp/actions/workflows/eslint.yml). We managed to correct all the errors and warnings that were reported by the tool. The report was shared with the team to improve the application.
 
 ## Functional Testing
 
 For the functional testing, we used GitHub projects to store all the test cases and their results. The tests were written by Juan Felipe Restrepo. The tests were performed by Kevin Quiroz and Juan Felipe Restrepo. Bugs were reported from the execution of the test cases.
 
 [Link to Test Cases View](https://github.com/users/KevinQzG/projects/5/views/15)
+
+### Automated Functional Testing
+
+I also configured a workflow to run cucumber and selenium for the automated functional testing. The tests were written and performed by Juan Felipe Restrepo. They were also executed in the github's virtual machine with github actions. It executes every time a pull request is uploaded to the main branch. Additionally, The tests are executed in a headless chrome browser. Every time a test fails, the report is uploaded in the action execution, in a html file named `cucumber-report.html`. The report contains the results of the tests, the screenshots of the tests, and the logs of the tests. The report is shared with the team to improve the application.
+
+[Link to Automated Functional Testing](https://github.com/KevinQzG/HospitApp/actions/workflows/functional-testing.yml)
+
+**Final Note**: When a functional test fails, a issue is created in the backlog as a bug which must be reviewed and detail by Juan Felipe Restrepo.
+
+![Example of Functional Testing Report](./img/Deliverable%202/testing/cucumber-report.png)
 
 ## Non-Functional Testing or Usability Testing
 
@@ -165,3 +173,5 @@ The results of the form were collected and analyzed by Juan Felipe Restrepo. The
 For the error reporting, we used GitHub Projects where a view contains all the reported bugs and issues. The issues were reported by the team member who found the bug. The issues were assigned to the team member responsible for fixing the bug. The issues were prioritized by the team to fix the most critical bugs first. The issues were closed when the bug was fixed. The issues were shared with the team to improve the application. You can see filter the reported bugs for sprint 1, 2 or 3 by looking at the `iteration` label.
 
 [Link to Error Reporting View](https://github.com/users/KevinQzG/projects/5/views/16)
+
+For this sprint we had a total of 4 bugs reported.
