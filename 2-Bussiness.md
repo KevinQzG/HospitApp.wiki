@@ -184,19 +184,18 @@ We are developing a marketing strategy to promote our medical management applica
 
 We have prepared a global budget for the project execution, considering a table like the one shown below:
 
-| ITEMS | SOURCES | TOTAL |
-|-------|---------|-------|
-| | Own (entrepreneurial team) | Other sources (specify which) |
-| PERSONNEL | COP 15M (initial salaries for the founding team) | COP 0 | COP 15M |
-| EQUIPMENT | COP 5M (basic equipment for development) | COP 0 | COP 5M |
-| SOFTWARE | COP 10M (software licenses and development tools) | COP 0 | COP 10M |
-| MATERIALS | COP 2M (office supplies and others) | COP 0 | COP 2M |
-| FIELD TRIPS | COP 1M (visits to clinics for research) | COP 0 | COP 1M |
-| BIBLIOGRAPHIC MATERIAL | COP 0 | COP 0 | COP 0 |
-| PUBLICATIONS, PATENTS, OR SOFTWARE REGISTRATION | COP 5M (software registration and data protection) | COP 0 | COP 5M |
-| TECHNICAL SERVICES | COP 2M (initial technical consulting) | COP 0 | COP 2M |
-| TRAVEL | COP 0 | COP 0 | COP 0 |
-| **TOTAL** | **COP 40M** | **COP 0** | **COP 40M** |
+| ITEMS | PRICE | TOTAL |
+|-------|-------|-------|
+| PERSONNEL | COP 15M | COP 15M |
+| EQUIPMENT | COP 5M | COP 5M |
+| SOFTWARE | COP 10M | COP 10M |
+| MATERIALS | COP 2M | COP 2M |
+| FIELD TRIPS | COP 1M | COP 1M |
+| BIBLIOGRAPHIC MATERIAL | COP 0 | COP 0 |
+| PUBLICATIONS, PATENTS, OR SOFTWARE REGISTRATION | COP 5M | COP 5M |
+| TECHNICAL SERVICES | COP 2M | COP 2M |
+| TRAVEL | COP 0 | COP 0 |
+| **TOTAL** | **COP 40M** | **COP 40M** |
 
 ### Operation Budget
 
