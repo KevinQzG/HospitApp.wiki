@@ -239,11 +239,10 @@ In this section, we will project the first year of operation, calculating month 
 
 We outline below the type of product or service we expect to sell and the respective cost per user.
 
-For example, the cost may be tied to the unit, but we can offer services such as monthly subscriptions, Premium services, or additional support.
+For example, the cost may be tied to the unit, but we can offer services such as IPS promotion subscriptions.
 
-- **Product or Service:** Monthly subscription to the medical management application.  
-- **Value per Unit or Client:** COP 100K per user (monthly subscription).
-
+**Product or Service:** Monthly subscription to the IPS promotion app.
+- **Value per Unit or Client:** COP 100,000 per user (monthly subscription).
 #### Projection for the First Year of Operation
 
 We complete the following table based on realistic market projections and the costs and revenues estimated in the previous tables:
