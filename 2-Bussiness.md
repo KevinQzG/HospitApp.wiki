@@ -174,11 +174,11 @@ HospitApp provides **an intuitive platform** that allows users to:
 
 # Business Plan Version 2
 
-## 6. Marketing and Sales Strategy
+## Marketing and Sales Strategy
 
 We are developing a marketing strategy to promote our medical management application, targeting our audience: clinics, hospitals, and patients. We have considered the projected costs of these services in the Financials section budget.
 
-## 7. Financials
+## Financials
 
 ### Pre-operation Budget
 
