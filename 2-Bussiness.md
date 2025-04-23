@@ -1,9 +1,10 @@
-#  HospitApp Business Plan
+# HospitApp Business Plan
 
 ---
+
 ## Table of Contents
 
-- [ HospitApp Business Plan](#hospitapp-business-plan)
+- [HospitApp Business Plan](#hospitapp-business-plan)
   - [Table of Contents](#table-of-contents)
   - [Executive Summary](#executive-summary)
     - [**Business Description**](#business-description)
@@ -27,9 +28,16 @@
   - [Product or Service](#product-or-service)
     - [**Service Description**](#service-description)
     - [**Value Proposition**](#value-proposition)
+  - [Marketing and Sales Strategy](#marketing-and-sales-strategy)
   - [Financials](#financials)
-    - [**Financial Projections**](#financial-projections)
-    - [**Funding Needs**](#funding-needs)
+    - [**Pre-operation Budget**](#pre-operation-budget)
+    - [**Operation Budget**](#operation-budget)
+      - [**Fixed Costs**](#fixed-costs)
+      - [**Variable Costs**](#variable-costs)
+    - [**First Year of Operation**](#first-year-of-operation)
+      - [**Type of Product or Service Offered and Sales Value per Unit or Client**](#type-of-product-or-service-offered-and-sales-value-per-unit-or-client)
+      - [**Projection for the First Year of Operation**](#projection-for-the-first-year-of-operation)
+    - [**Balance and Break-even Point**](#balance-and-break-even-point)
 
 ---
 
@@ -164,44 +172,98 @@ HospitApp provides **an intuitive platform** that allows users to:
 
 ---
 
-## Financials  
+# Business Plan Version 2
 
-### **Financial Projections**  
-- **Year 1:** Loss of **COP 40M** *(investment phase, no revenue yet)*.  
-  - **COP 20M** in product development *(backend, frontend, database, hosting, and security)*.  
-  - **COP 10M** in marketing *(website, social media, basic ads, branding)*.  
-  - **COP 7M** in operations *(domain, hosting, basic software, legal setup)*.  
-  - **COP 3M** in taxes and compliance *(business registration, accounting, data protection legalities)*.  
+## 6. Marketing and Sales Strategy
 
-- **Year 2:** Revenue of **COP 50M**, reducing losses.  
-  - **COP 20M** in product improvements *(performance upgrades, bug fixes, new features)*.  
-  - **COP 15M** in marketing and growth *(ads, SEO, social media campaigns, partnerships)*.  
-  - **COP 10M** in operations *(customer support, improved hosting, basic salaries for the team)*.  
-  - **COP 5M** in taxes and social security *(income tax, legal compliance fees, security policies)*.  
+We are developing a marketing strategy to promote our medical management application, targeting our audience: clinics, hospitals, and patients. We have considered the projected costs of these services in the Financials section budget.
 
-- **Year 3:** Revenue of **COP 100M**, reaching break-even.  
-  - **COP 40M** in expansion *(scaling infrastructure, adding more features, UX/UI optimization)*.  
-  - **COP 25M** in marketing and growth *(expanding brand reach, paid ads, partnerships with clinics and hospitals)*.  
-  - **COP 20M** in operations and salaries *(part-time developer salaries, customer support team, business operations)*.  
-  - **COP 15M** in taxes and regulations *(income tax, legal compliance, employee contributions)*.  
+## 7. Financials
 
----
+### Pre-operation Budget
 
-### **Funding Needs – COP 80-100M**  
-- **Product Development (40%) – COP 32-40M**  
-  - **COP 25M** in software development *(Next.js frontend, NestJS backend, database, APIs, security measures)*.  
-  - **COP 10M** in infrastructure *(cloud services, hosting, domain, performance optimization)*.  
+We have prepared a global budget for the project execution, considering a table like the one shown below:
 
-- **Marketing & Growth (25%) – COP 20-25M**  
-  - **COP 10M** in digital advertising *(Google Ads, Facebook Ads, influencer marketing, SEO)*.  
-  - **COP 5M** in partnerships *(clinics, hospitals, insurance companies, medical influencers)*.  
-  - **COP 5M** in branding and materials *(website redesign, promotional content, media presence)*.  
+| ITEMS | SOURCES | TOTAL |
+|-------|---------|-------|
+| | Own (entrepreneurial team) | Other sources (specify which) |
+| PERSONNEL | COP 15M (initial salaries for the founding team) | COP 0 | COP 15M |
+| EQUIPMENT | COP 5M (basic equipment for development) | COP 0 | COP 5M |
+| SOFTWARE | COP 10M (software licenses and development tools) | COP 0 | COP 10M |
+| MATERIALS | COP 2M (office supplies and others) | COP 0 | COP 2M |
+| FIELD TRIPS | COP 1M (visits to clinics for research) | COP 0 | COP 1M |
+| BIBLIOGRAPHIC MATERIAL | COP 0 | COP 0 | COP 0 |
+| PUBLICATIONS, PATENTS, OR SOFTWARE REGISTRATION | COP 5M (software registration and data protection) | COP 0 | COP 5M |
+| TECHNICAL SERVICES | COP 2M (initial technical consulting) | COP 0 | COP 2M |
+| TRAVEL | COP 0 | COP 0 | COP 0 |
+| **TOTAL** | **COP 40M** | **COP 0** | **COP 40M** |
 
-- **Operations & Salaries (25%) – COP 20-25M**  
-  - **COP 15M** in basic salaries *(team of 4, part-time work, reinvestment in growth)*.  
-  - **COP 5M** in tools and software *(cloud storage, management tools, design software, accounting software)*.  
+### Operation Budget
 
-- **Contingency & Compliance (10%) – COP 8-10M**  
-  - **COP 5M** in legal compliance *(business registration, Habeas Data protection, consulting fees)*.  
-  - **COP 3M** in emergency fund *(unexpected costs, additional tax obligations, legal advisory)*.  
----
+Once the budget for developing and launching the application has been established, we now detail the operational budget to calculate the projection and sales needs, and to determine the break-even point and economic viability of the project.
+
+We estimate the fixed and variable costs to maintain the operation as follows:
+
+#### Fixed Costs
+
+Costs that remain constant regardless of the number of users, estimating their approximate monthly value.
+
+For example, fixed costs would include personnel for ongoing support and development, servers required for hosting, office space rental, and taxes.
+
+| ITEM | MONTHLY VALUE |
+|------|---------------|
+| Personnel (support and development) | COP 5M |
+| Servers and hosting | COP 2M |
+| Office space rental | COP 1M |
+| Taxes and legal compliance | COP 1M |
+| **TOTAL** | **COP 9M** |
+
+#### Variable Costs
+
+Costs associated with the number of users.
+
+For example, variable costs are linked to additional support per user, marketing costs per user, and additional infrastructure costs.
+
+| ITEM | VALUE PER USER |
+|------|----------------|
+| Additional support per user | COP 5K |
+| Marketing costs per user | COP 10K |
+| Additional infrastructure per user | COP 5K |
+| **TOTAL** | **COP 20K** |
+
+### First Year of Operation
+
+In this section, we will project the first year of operation, calculating month by month, over 12 months, the number of users we expect to serve.
+
+#### Type of Product or Service Offered and Sales Value per Unit or Client
+
+We outline below the type of product or service we expect to sell and the respective cost per user.
+
+For example, the cost may be tied to the unit, but we can offer services such as monthly subscriptions, Premium services, or additional support.
+
+- **Product or Service:** Monthly subscription to the medical management application.  
+- **Value per Unit or Client:** COP 100K per user (monthly subscription).
+
+#### Projection for the First Year of Operation
+
+We complete the following table based on realistic market projections and the costs and revenues estimated in the previous tables:
+
+| MONTH | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|-------|---|---|---|---|---|---|---|---|---|---|---|---|
+| Estimated Clients or Sales | 50 | 75 | 100 | 150 | 200 | 250 | 300 | 350 | 400 | 450 | 500 | 550 |
+| Revenues (COP 100K per user) | COP 5M | COP 7.5M | COP 10M | COP 15M | COP 20M | COP 25M | COP 30M | COP 35M | COP 40M | COP 45M | COP 50M | COP 55M |
+| Expenses (Fixed Costs: COP 9M + Variable Costs: COP 20K per user) | COP 10M | COP 10.5M | COP 11M | COP 12M | COP 13M | COP 14M | COP 15M | COP 16M | COP 17M | COP 18M | COP 19M | COP 20M |
+| **TOTAL** | -COP 5M | -COP 3M | -COP 1M | COP 3M | COP 7M | COP 11M | COP 15M | COP 19M | COP 23M | COP 27M | COP 31M | COP 35M |
+
+### Balance and Break-even Point
+
+We summarize the annual projection tables and generate a graph over time to observe the projection of sales and expenses VS revenues, in order to determine when the break-even point (the moment when expenses equal revenues) will be reached.
+
+- **Break-even Point:** Reached in **month 4**, when revenues (COP 15M) exceed expenses (COP 12M).  
+- From month 4 onward, the project begins to generate profits, reaching a total of COP 35M in net revenues by the end of the first year.
+
+**Graph:**
+
+![break_even_graph](https://github.com/user-attachments/assets/8d57b4fc-362d-4ac1-bf99-3eda7a58efb8)
+*Graph Description:*  
+The graph shows an expenses line starting at COP 10M (month 1) and gradually increasing to COP 20M (month 12), while the revenues line starts at COP 5M (month 1) and grows to COP 55M (month 12). The intersection point (break-even) occurs in month 4, and the gap between revenues and expenses widens in favor of revenues as the months progress.
