@@ -5,6 +5,7 @@
 - [Unit Testing](#unit-testing)
 - [Static Code Analyzer](#static-code-analyzer)
 - [Functional Testing](#functional-testing)
+- [Automated Functional Testing](#automated-functional-testing)
 - [Non-Functional Testing or Usability Testing](#non-functional-testing-or-usability-testing)
     - [Usability LightHouse](#usability-lighthouse)
     - [Usability Test Form](#usability-test-form)
@@ -54,7 +55,7 @@ I also configured a workflow to run cucumber and selenium for the automated func
 
 ### Usability LightHouse
 
-For every page or route of the application, we used the LightHouse tool to test the usability of the application. The tests were performed by Kevin Quiroz and Juan Felipe Restrepo. Every page was with perfect results 100% in all the categories, except for the IPS results page, which had a 98% in the performance category. The results were shared with the team to improve the application.
+For every page or route of the application, we used the LightHouse tool to test the usability of the application. The tests were performed by Kevin Quiroz and Juan Felipe Restrepo. We reduced the tests to the results page.
 
 ![Usability LightHouse Results](./img/Deliverable%202/testing/usability-lighthouse-results.jpeg)
 
