@@ -272,5 +272,22 @@ Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
 
 ![Meeting in EAFIT Picture](./img/Meetings/10/Meeting.jpeg)
 
+# Sprint 3
 
+## Eleventh Meeting
+### Date and Time
+- April 30, 2025 from 9 AM to 9:30 AM.
 
+### Techniques or Tools
+**Meeting**. We just met in person at EAFIT.
+
+### Conflict
+We didn't have any conflicts during this meeting. We just discussed about the progress of the user stories and the tasks that we have to do for the next meeting.
+### Subject
+We had this meeting to discuss the progress of the user stories that each one have to do for the next sprint.
+
+### Participants
+Juan Felipe Restrepo, Kevin Quiróz and Julián Mejía.
+
+### Evidence
+![Meeting in EAFIT Picture](./img/Meetings/11/Meeting.jpeg)

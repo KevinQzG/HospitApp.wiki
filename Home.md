@@ -115,6 +115,10 @@ HospitApp ensures **faster and more informed medical access** by helping users:
 
 [Link to Sprint 2 Presentation](https://www.canva.com/design/DAGe5gnejhY/0JQDij0LV4bouGdmqztPvA/edit?utm_content=DAGe5gnejhY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+### Sprint 3
+
+[Link to Sprint 3 Presentation](https://www.canva.com/design/DAGe5gnejhY/0JQDij0LV4bouGdmqztPvA/edit?utm_content=DAGe5gnejhY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 
 
 
