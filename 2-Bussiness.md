@@ -38,8 +38,8 @@
       - [**Projection for the First Year of Operation**](#projection-for-the-first-year-of-operation)
     - [**Balance and Break-even Point**](#balance-and-break-even-point)
   - [Risks and Contingencies](#risks-and-contingencies)
+  - [Summary of risks and contingencies](#summary-of-risks-and-contingencies)
   - [Conclusion – Project Viability](#conclusion--project-viability)
-
 
 ---
 
@@ -283,6 +283,16 @@ HospitApp, like any digital healthcare platform, faces a number of potential ris
 - Launch **educational campaigns and free trial models** to encourage hospital subscriptions and demonstrate value.
 - Monitor healthcare and data regulations with the support of legal advisors to maintain compliance.
 - Enforce strict **data encryption, access control**, and conduct regular **security audits** to protect sensitive information.
+
+### Summary of risks and contingencies
+
+| **Risk**                                | **Impact**       | **Contingency Plan**                                                                 |
+|----------------------------------------|------------------|--------------------------------------------------------------------------------------|
+| Technology Dependence                  | High             | Cloud-based redundant infrastructure (AWS/GCP)                                      |
+| Low Adoption by Healthcare Providers   | Medium           | Free trials, awareness campaigns for IPS                                            |
+| Regulatory Changes                     | Medium           | Legal monitoring and adaptive architecture                                          |
+| Cybersecurity Threats                  | High             | Encryption, access control, regular audits                                          |
+
 
 ## Conclusion – Project Viability
 
