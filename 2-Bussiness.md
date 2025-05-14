@@ -1,7 +1,6 @@
 # HospitApp Business Plan
 
 ---
-
 ## Table of Contents
 
 - [HospitApp Business Plan](#hospitapp-business-plan)
@@ -38,6 +37,9 @@
       - [**Type of Product or Service Offered and Sales Value per Unit or Client**](#type-of-product-or-service-offered-and-sales-value-per-unit-or-client)
       - [**Projection for the First Year of Operation**](#projection-for-the-first-year-of-operation)
     - [**Balance and Break-even Point**](#balance-and-break-even-point)
+  - [Risks and Contingencies](#risks-and-contingencies)
+  - [Conclusion – Project Viability](#conclusion--project-viability)
+
 
 ---
 
@@ -265,3 +267,27 @@ We summarize the annual projection tables and generate a graph over time to obse
 ![break_even_graph](https://github.com/user-attachments/assets/8d57b4fc-362d-4ac1-bf99-3eda7a58efb8)
 *Graph Description:*  
 The graph shows an expenses line starting at COP 10M (month 1) and gradually increasing to COP 20M (month 12), while the revenues line starts at COP 5M (month 1) and grows to COP 55M (month 12). The intersection point (break-even) occurs in month 4, and the gap between revenues and expenses widens in favor of revenues as the months progress.
+
+## Risks and Contingencies
+
+HospitApp, like any digital healthcare platform, faces a number of potential risks and challenges:
+
+### **Risks**
+- **Technology Dependence:** System outages or server failures may affect platform availability.
+- **Low Adoption by Healthcare Providers:** If hospitals and clinics do not see the value in subscribing, growth may be limited.
+- **Regulatory Changes:** Updates to data protection laws or healthcare regulations could require changes to the platform.
+- **Cybersecurity Threats:** Risks of data breaches or cyberattacks compromising sensitive user and hospital data.
+
+### **Contingency Plans**
+- Implement a **cloud-based scalable and redundant infrastructure** (e.g., AWS or GCP) to ensure high availability and resilience.
+- Launch **educational campaigns and free trial models** to encourage hospital subscriptions and demonstrate value.
+- Monitor healthcare and data regulations with the support of legal advisors to maintain compliance.
+- Enforce strict **data encryption, access control**, and conduct regular **security audits** to protect sensitive information.
+
+## Conclusion – Project Viability
+
+HospitApp is a **technically feasible and economically viable** solution with high potential for social impact. The subscription-based model ensures sustainability starting in **month 4** of operation, as demonstrated in our financial projections. 
+
+The founding team possesses the necessary **technical and strategic expertise** to execute the plan, and the identified market needs highlight a **strong demand** for better healthcare access solutions in Colombia.
+
+With its innovative combination of **real-time data, smart filtering, and navigation tools**, HospitApp stands out as a **reliable and scalable** digital healthcare platform poised for regional expansion across Latin America.
