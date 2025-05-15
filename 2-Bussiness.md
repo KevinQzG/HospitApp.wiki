@@ -277,21 +277,25 @@ HospitApp, like any digital healthcare platform, faces a number of potential ris
 - **Low Adoption by Healthcare Providers:** If hospitals and clinics do not see the value in subscribing, growth may be limited.
 - **Regulatory Changes:** Updates to data protection laws or healthcare regulations could require changes to the platform.
 - **Cybersecurity Threats:** Risks of data breaches or cyberattacks compromising sensitive user and hospital data.
+- **Lack of Access to Centralized IPS/EPS Databases:** Incomplete or inconsistent healthcare provider data can limit search accuracy and platform value.
 
 ### **Contingency Plans**
 - Implement a **cloud-based scalable and redundant infrastructure** (e.g., AWS or GCP) to ensure high availability and resilience.
 - Launch **educational campaigns and free trial models** to encourage hospital subscriptions and demonstrate value.
 - Monitor healthcare and data regulations with the support of legal advisors to maintain compliance.
 - Enforce strict **data encryption, access control**, and conduct regular **security audits** to protect sensitive information.
+- **Establish partnerships** with public health institutions and private entities to gain access to verified IPS/EPS datasets and maintain data consistency.
+
 
 ### Summary of risks and contingencies
 
-| **Risk**                                | **Impact**       | **Contingency Plan**                                                                 |
-|----------------------------------------|------------------|--------------------------------------------------------------------------------------|
-| Technology Dependence                  | High             | Cloud-based redundant infrastructure (AWS/GCP)                                      |
-| Low Adoption by Healthcare Providers   | Medium           | Free trials, awareness campaigns for IPS                                            |
-| Regulatory Changes                     | Medium           | Legal monitoring and adaptive architecture                                          |
-| Cybersecurity Threats                  | High             | Encryption, access control, regular audits                                          |
+| **Risk**                                        | **Impact** | **Contingency Plan**                                                                                   |
+|-------------------------------------------------|------------|----------------------------------------------------------------------------------------------------------|
+| Technology Dependence                           | High       | Cloud-based redundant infrastructure (AWS/GCP)                                                           |
+| Low Adoption by Healthcare Providers            | Medium     | Free trials, awareness campaigns for IPS                                                                 |
+| Regulatory Changes                              | Medium     | Legal monitoring and adaptable platform architecture                                                     |
+| Cybersecurity Threats                           | High       | Data encryption, access control, regular security audits                                                 |
+| Lack of Access to Centralized IPS/EPS Databases | High       | Partnerships with public/private health entities to access and unify reliable IPS/EPS datasets          |
 
 
 ## Conclusion – Project Viability
