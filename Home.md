@@ -24,6 +24,7 @@ HospitApp is a **web-based platform** designed to **optimize access to healthcar
 - [QA and Testing Sprint 3](QA-Testing-Sprint-3)
 - [Retrospective](Retrospective)
 - [Meetings](Meetings)
+- [User Manual](#user-manual)
 - [Sprint Presentation](#Sprint-Presentation)
 
 ---
@@ -99,6 +100,9 @@ HospitApp ensures **faster and more informed medical access** by helping users:
 - **APIs**: Google Maps API, Waze API  
 
 ---
+
+## User Manual
+The user manual can be found at the webpage [User Manual](https://hospitapp.vercel.app/manual)
 
 ## Sprint Presentation
 
